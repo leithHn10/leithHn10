@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Leith 👋
 
-<!--
-**leithHn10/leithHn10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I study Engineering & Management (Wirtschaftsingenieurwesen) at TH Mannheim. I look for problems in how businesses work and turn them into tools people can use.
 
-Here are some ideas to get you started:
+### Current project: Dienstplan Manager
+A shift-planning tool for retail stores. I saw at my student job that the monthly plan was made by hand and that standard software didn't fit. So I built a tool that adapts to the store.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm interested in
+Business development · Product management · Process automation · AI tools
+
+### Languages
+English · French · Arabic · German
+
+📫 [LinkedIn](https://www.linkedin.com/in/leithhannachi/)
